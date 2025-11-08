@@ -2,6 +2,10 @@
 
 A Model Context Protocol (MCP) server that provides tools for interacting with the Apollo.io API. This server enables AI assistants to search for accounts, enrich people and organization data, and retrieve contact information.
 
+<a href="https://glama.ai/mcp/servers/@FromSmall2Big/Apollo-MCP">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@FromSmall2Big/Apollo-MCP/badge" alt="Apollo.io Server MCP server" />
+</a>
+
 ## Features
 
 ### Account Management
@@ -238,4 +242,4 @@ For Apollo.io API issues:
 
 ## License
 
-MIT License - see LICENSE file for details. 
+MIT License - see LICENSE file for details.
